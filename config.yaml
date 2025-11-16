@@ -1,0 +1,48 @@
+# 🚨 Crime Investigator - ADK Configuration
+# Agent Development Kit (Google)
+
+project:
+  name: crime-investigator
+  description: 7-Agent Crime Investigation System
+  version: "1.0.0"
+
+agent:
+  name: crime_investigator
+  model: gemini-2.5-flash-lite
+  description: >
+    Multi-agent system for crime investigation and victim support.
+    Coordinates 7 specialized agents for comprehensive investigation.
+
+agents:
+  - name: incident_intake_agent
+    description: Extracts incident details from reports
+
+  - name: danger_zone_agent
+    description: Analyzes danger level of locations
+
+  - name: police_finder_agent
+    description: Finds nearest police stations
+
+  - name: evidence_agent
+    description: Collects and organizes evidence
+
+  - name: suspect_agent
+    description: Creates suspect profiles
+
+  - name: legal_agent
+    description: Provides legal guidance
+
+  - name: approval_agent
+    description: Human approval checkpoint
+
+capabilities:
+  - multi_agent_coordination
+  - real_time_logging
+  - observability
+  - state_management
+  - error_handling
+
+security:
+  require_api_key: true
+  log_level: DEBUG
+  rate_limiting: true
